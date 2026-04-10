@@ -34,3 +34,5 @@ with open('relatorio_livros.csv', 'w', newline='', encoding='utf-8') as banco_li
     gravador = csv.DictWriter(banco_livros, fieldnames=["titulo", "preco"])
     gravador.writeheader()
     gravador.writerows(dados_extraidos)
+
+    print(f'Relatório CSV gerado com sucesso!')
